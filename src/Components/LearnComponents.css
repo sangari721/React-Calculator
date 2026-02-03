@@ -1,0 +1,44 @@
+/* Full page background */
+body {
+  background-color: #f0f2f5; 
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  height: 100vh;          
+}
+
+/* Card style */
+.card {
+  background-color: #fff;      
+  padding: 30px 40px;          
+  border-radius: 10px;         
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;               
+}
+
+/* Input style inside card */
+.card input {
+  padding: 8px;
+  margin: 8px 0;
+  width: 90%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Button style */
+.card button {
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #45a049;
+}
